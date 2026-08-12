@@ -1,0 +1,88 @@
+{%- comment -%}
+  CorsaNova brand wordmark (text-based, no uploaded image required).
+  Accepts optional: tagline (boolean), size ('sm' | 'md' | 'lg').
+  "CORSA" inherits currentColor so it adapts to the color scheme;
+  "NOVA" and the monogram accent use the brand electric blue.
+{%- endcomment -%}
+{%- assign cn_size = size | default: 'md' -%}
+<span class="cn-logo cn-logo--{{ cn_size }}" role="img" aria-label="{{ shop.name | default: 'CORSA NOVA' }}">
+  <span class="cn-logo__mark" aria-hidden="true">
+    <span class="cn-logo__mark-c">C</span><span class="cn-logo__mark-n">N</span>
+  </span>
+  <span class="cn-logo__text">
+    <span class="cn-logo__word"><span class="cn-logo__corsa">CORSA</span>&nbsp;<span class="cn-logo__nova">NOVA</span></span>
+    {%- if tagline -%}
+      <span class="cn-logo__tagline">Tecnología que va contigo</span>
+    {%- endif -%}
+  </span>
+</span>
+
+{% stylesheet %}
+  .cn-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    font-family: var(--font-heading--family, sans-serif);
+    line-height: 1;
+    color: currentColor;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .cn-logo__mark {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -0.08em;
+    font-size: 1.6em;
+  }
+
+  .cn-logo__mark-c {
+    color: currentColor;
+  }
+
+  .cn-logo__mark-n {
+    color: var(--cn-brand-blue, #1e7bff);
+  }
+
+  .cn-logo__text {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.15em;
+  }
+
+  .cn-logo__word {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-size: 1em;
+  }
+
+  .cn-logo__corsa {
+    color: currentColor;
+  }
+
+  .cn-logo__nova {
+    color: var(--cn-brand-blue, #1e7bff);
+  }
+
+  .cn-logo__tagline {
+    font-family: var(--font-body--family, sans-serif);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    font-size: 0.42em;
+    opacity: 0.85;
+  }
+
+  .cn-logo--sm {
+    font-size: 0.85rem;
+  }
+
+  .cn-logo--md {
+    font-size: 1.1rem;
+  }
+
+  .cn-logo--lg {
+    font-size: 1.5rem;
+  }
+{% endstylesheet %}
