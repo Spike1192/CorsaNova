@@ -55,7 +55,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Una experiencia envolvente que redefine tu día a día.</p>",
+                "text": "<p>Descubre nuestros gadgets y accesorios tecnológicos diseñados para hacer tu día más fácil, conectado y emocionante.</p>",
                 "width": "fit-content",
                 "max_width": "narrow",
                 "alignment": "left",
@@ -86,7 +86,7 @@
           "type": "jumbo-text",
           "name": "t:names.jumbo_text",
           "settings": {
-            "text": "conexiones que inspiran",
+            "text": "Tecnología que va contigo",
             "font": "var(--font-heading--family)",
             "alignment": "left",
             "line_height": "0.8",
@@ -169,7 +169,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "text": "<h3>Nuestros productos principales</h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -343,7 +343,7 @@
       },
       "name": "t:names.products_grid",
       "settings": {
-        "collection": "electronics-and-accessories-example-products",
+        "collection": "all",
         "layout_type": "grid",
         "carousel_on_mobile": false,
         "max_products": 8,
@@ -406,7 +406,7 @@
             "text_wwUwfj": {
               "type": "text",
               "settings": {
-                "text": "<h2>detalle y precisión tecnológica</h2>",
+                "text": "<h2>Smartwatches que cuidan de ti</h2>",
                 "width": "100%",
                 "max_width": "narrow",
                 "alignment": "left",
@@ -432,7 +432,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Cada dispositivo es una fusión de ingeniería avanzada y estética refinada.</p>",
+                "text": "<p>Monitorea tu salud, recibe notificaciones y mantente conectado con estilo, estés donde estés.</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -513,7 +513,7 @@
         "text_eFMntb": {
           "type": "text",
           "settings": {
-            "text": "<p>Curadores de innovación con ojo crítico y sensibilidad tecnológica.</p>",
+            "text": "<p>Más que una tienda, una experiencia de compra. Envíos a todo Colombia, compra segura y seguimiento en tiempo real.</p>",
             "width": "100%",
             "max_width": "narrow",
             "alignment": "center",
@@ -628,7 +628,7 @@
             "text_i94BBn": {
               "type": "text",
               "settings": {
-                "text": "<h2>Diseño sublime</h2>",
+                "text": "<h2>Audífonos inalámbricos</h2>",
                 "width": "100%",
                 "max_width": "narrow",
                 "alignment": "left",
@@ -654,7 +654,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Formas que dialogan con tu entorno.</p>",
+                "text": "<p>Sonido de alta calidad y conexión estable para acompañar cada momento de tu día.</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
