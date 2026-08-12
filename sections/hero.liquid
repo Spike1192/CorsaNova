@@ -327,7 +327,13 @@
   {{ media_slot_2 }}
 
   {% if media_count == 0 %}
-    {{ 'hero-apparel-1' | placeholder_svg_tag: 'hero__media' }}
+    {%- if section.settings.fallback_image != blank -%}
+      <div class="{{ media_wrapper_desktop_class }}">
+        {{ section.settings.fallback_image | asset_url | image_tag: class: 'hero__media', alt: section.settings.fallback_image, fetchpriority: fetch_priority }}
+      </div>
+    {%- else -%}
+      {{ 'hero-apparel-1' | placeholder_svg_tag: 'hero__media' }}
+    {%- endif -%}
   {%- endif -%}
 {% endcapture %}
 
@@ -359,7 +365,11 @@
     }}
   {% endif %}
   {% if media_count == 0 %}
-    {{ 'hero-apparel-1' | placeholder_svg_tag: 'hero__media' }}
+    {%- if section.settings.fallback_image != blank -%}
+      {{ section.settings.fallback_image | asset_url | image_tag: class: 'hero__media', alt: '' }}
+    {%- else -%}
+      {{ 'hero-apparel-1' | placeholder_svg_tag: 'hero__media' }}
+    {%- endif -%}
   {% endif %}
 {% endcapture %}
 
@@ -806,6 +816,12 @@
       "id": "image_1",
       "label": "t:settings.image",
       "visible_if": "{{ section.settings.media_type_1 == 'image' }}"
+    },
+    {
+      "type": "text",
+      "id": "fallback_image",
+      "label": "Imagen de respaldo (archivo en assets)",
+      "info": "Nombre de un archivo en la carpeta assets del tema (ej. corsanova-hero.png). Se muestra si no se ha subido una imagen."
     },
     {
       "type": "video",
